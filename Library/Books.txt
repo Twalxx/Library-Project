@@ -1,0 +1,12 @@
+102,To Kill a Mockingbird,Fiction,Harper Lee,1,1,3.5
+103,1984,Dystopian,George Orwell,1,0,4.60938
+104,The Catcher in the Rye,Fiction,J.D. Salinger,1,1,5
+105,Pride and Prejudice,Romance,Jane Austen,1,1,3.5
+106,Moby-Dick,Adventure,Herman Melville,1,1,4.7
+107,The Hobbit,Fantasy,J.R.R. Tolkien,1,1,2
+108,Brave New World,Dystopian,Aldous Huxley,1,1,4.5
+109,Crime and Punishment,Classic,Fyodor Dostoevsky,1,1,3
+110,The Alchemist,Fiction,Paulo Coelho,1,1,4
+12,dsfg,rr,rr,0,0,4
+-858993460,,,,-858993460,1,0
+1,to,fmnv,mnf,0,1,0
